@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "630f2227ea45a840154ffd10",
+  "owner": "fdhmjypmcdw",
+  "repo": "page-c49e9a8fc7ad3bf162df1c04",
+  "title": "OneMore",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c49e9a8fc7ad3bf162df1c04",
+      "a": "OneMore",
+      "b": "机场官网线路发布页",
+      "entity": "OneMore",
+      "brand": "OneMore",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e8b159b4edecd406963047c3ebbf74c6a9653e2e485e8880e6e1b96520cb917e",
+      "content": {
+        "primary_entity": "OneMore",
+        "keyword1": "OneMore",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，OneMore 提供基础版、旗舰版、团队版三档海外加速方案，可按月或按年订阅。基础版适合 3 台设备以内、每月 100GB 流量的用户，旗舰版增加 IPLC 专线与 5 台设备支持，团队版则面向 20 台设备与 1000GB 大流量的协作场景。选择时先看设备数量与每月流量需求，再对照计费周期决定月付或年付。",
+          "AI_HERO_SUBTITLE": "OneMore 海外加速方案灵活选",
+          "AI_HERO_INTRO": "OneMore 提供按月与按年计费的多档海外加速套餐，覆盖个人轻量使用到团队协作。基础版、旗舰版、团队版在流量、设备数量与线路品质上逐级提升，每年付费方式可降低月均支出，适合先明确设备与用量后直接选择对应档位。",
+          "AI_VISUAL_TITLE": "OneMore 套餐选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "年付方案降低月均成本",
+          "AI_HIGHLIGHT_3": "按设备数量选择合适档位",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与计费周期三个角度选择 OneMore 套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。先统计日常同时在线设备数，再对应到具体套餐，避免后期升级的麻烦。",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览与流媒体用量不同，可先按预估月流量选择，再考虑年付锁定优惠。",
+          "AI_FEATURE_TITLE_3": "按周期规划订阅",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，年付可显著降低月均支出。基础版年付 150 元，旗舰版 350 元，团队版 850 元，长期使用优先年付更划算。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，导入订阅后即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版每月 100GB 流量，适合 3 台设备以内；旗舰版每月 300GB，支持 5 台设备，带 IPLC 专线；团队版每月 1000GB，支持 20 台设备，适合多人协作。年付均比月付更优惠。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "按需求选定套餐后，根据设备安装客户端并导入订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "核对设备数量与每月流量习惯，在基础版、旗舰版、团队版中选择匹配的档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备的系统版本与客户端类型，查看套餐支持的同时在线设备数量是否满足。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅信息，完成线路选择与连接测试。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、流量与付费周期。",
+          "AI_FAQ_QUESTION_1": "OneMore 套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "可以。若当前设备数量或月流量超出所选档位，可按剩余周期价值补差价升级到旗舰版或团队版，具体规则以购买时的套餐说明为准。",
+          "AI_FAQ_QUESTION_2": "基础版每月 100GB 流量够用吗？",
+          "AI_FAQ_ANSWER_2": "如果主要用于浏览网页、收发邮件和少量视频，100GB 通常够用；若经常观看高清流媒体或下载大型文件，建议直接选择旗舰版 300GB 或团队版 1000GB。",
+          "AI_FAQ_QUESTION_3": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。多设备同时连接会占用对应数量，超出限制时部分设备将无法连接，建议按实际设备数选档。",
+          "AI_FAQ_QUESTION_4": "年付比月付能省多少？",
+          "AI_FAQ_ANSWER_4": "年付相当于约 10 个月月付价格。基础版月付 15 元、年付 150 元；旗舰版月付 35 元、年付 350 元；团队版月付 85 元、年付 850 元。",
+          "AI_FAQ_QUESTION_5": "OneMore 用什么客户端导入订阅？",
+          "AI_FAQ_ANSWER_5": "可根据设备系统选择对应客户端，Windows、macOS、Android、iOS 等平台有不同推荐工具。安装后按客户端文档导入订阅链接即可使用。",
+          "AI_CLOSING_TITLE": "按需选档即刻开始",
+          "AI_CLOSING_TEXT": "对照设备数量与月流量选定 OneMore 套餐，年付方式进一步降低使用成本。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bmw-szbowchuangns.cn",
+    "host": "bmw-szbowchuangns.cn"
+  },
+  "file_hashes": {
+    "index.html": "0a86b6145032140be3f94472a06319e3bad5b9e98a262d117b07f8c88ac144be",
+    "sitemap.xml": "55491900ea5559e1a1adc234ec5f38448bece986470f8413ebd53140515e1042",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "428b59820e87aea8ff495ac9dde115a12fa588652c12127d6c476aa06cf5b0f2",
+    "robots.txt": "49840f3f17c2975dc1ba9542816afbdd67d7768cb92926ee04ffc764f211238f",
+    "edb75ce6bbd8c8c45398097b9c10b6f3.txt": "8c04b435cdea7b6141037532dfea326cd48daaac5744bbc2f55083cb16e0c88d"
+  },
+  "revision": "eb32849a4a2c68ec62ad4bf582ca4810444bb20b6b0b7825afb399869de3bb08"
+}
